@@ -23,7 +23,7 @@ const Methods: React.FC = () => {
   };
 
   const itemVariants = {
-    hidden: { opacity: 0, x: -20 },
+    hidden: { opacity: 0, y: 20 },
     visible: { 
       opacity: 1, 
       y: 0,
@@ -32,13 +32,13 @@ const Methods: React.FC = () => {
   };
 
   return (
-    <section id="metodo" className="py-24 bg-brand-dark text-white relative overflow-hidden">
+    <section id="metodo" className="py-12 md:py-16 lg:py-20 bg-brand-dark text-white relative overflow-hidden">
         {/* Abstract Background Element */}
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-red/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
         <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-brand-blue/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="flex flex-col lg:flex-row items-center lg:items-start gap-12 lg:gap-20">
+        <div className="flex flex-col lg:flex-row items-center lg:items-start gap-8 md:gap-12 lg:gap-20">
           {/* Text and Grid Content */}
           <div className="w-full lg:w-1/2 lg:pt-8">
             <motion.div 
@@ -46,11 +46,11 @@ const Methods: React.FC = () => {
               whileInView="visible"
               viewport={{ once: true, margin: "-100px" }}
               variants={headerVariants}
-              className="mb-12 border-b border-white/10 pb-8"
+              className="mb-8 md:mb-12 border-b border-white/10 pb-8"
             >
               <span className="text-brand-red font-bold tracking-widest uppercase text-xs mb-3 block font-sans">Metodología Avanzada</span>
               <div className="flex flex-col gap-6">
-                <h2 className="font-sans text-3xl lg:text-4xl font-bold tracking-tight leading-tight">
+                <h2 className="font-sans text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight leading-tight">
                     Ciencia Aplicada a la Seguridad
                 </h2>
                 <p className="text-gray-400 text-lg font-light leading-relaxed">
@@ -64,7 +64,7 @@ const Methods: React.FC = () => {
               whileInView="visible"
               viewport={{ once: true, margin: "-50px" }}
               variants={containerVariants}
-              className="grid grid-cols-1 sm:grid-cols-2 gap-8 lg:gap-10"
+              className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8 lg:gap-10"
             >
               {METHODS.map((method, index) => (
                 <motion.div 
@@ -89,8 +89,8 @@ const Methods: React.FC = () => {
 
           {/* Image Side */}
           <motion.div 
-            initial={{ opacity: 0, x: 40 }}
-            whileInView={{ opacity: 1, x: 0, transition: { duration: 0.8, ease: 'easeOut', delay: 0.2 } }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0, transition: { duration: 0.8, ease: 'easeOut', delay: 0.2 } }}
             viewport={{ once: true, margin: "-100px" }}
             className="w-full lg:w-1/2 flex justify-center items-center"
           >

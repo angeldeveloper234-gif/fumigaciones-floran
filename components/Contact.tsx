@@ -52,20 +52,20 @@ const Contact: React.FC = () => {
     };
 
   return (
-    <section id="contacto" className="py-24 bg-white overflow-hidden">
+    <section id="contacto" className="py-12 md:py-16 lg:py-20 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-24">
             
             {/* Info Column */}
             <motion.div 
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, ease: 'easeOut' }}
               className="lg:col-span-5 space-y-12"
             >
                 <div className="space-y-4">
-                    <h2 className="font-display text-4xl lg:text-5xl font-black text-brand-dark tracking-tight leading-tight">Hablemos</h2>
+                    <h2 className="font-display text-2xl md:text-3xl lg:text-4xl font-black text-brand-dark tracking-tight leading-tight">Hablemos</h2>
                     <p className="text-xl text-gray-500 font-light leading-relaxed">
                         ¿Problemas de plagas? La solución empieza con un mensaje directo a Joel Flores. Atención inmediata en León, Gto.
                     </p>
@@ -104,8 +104,8 @@ const Contact: React.FC = () => {
 
             {/* Form Column */}
             <motion.div 
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, ease: 'easeOut' }}
               className="lg:col-span-7"

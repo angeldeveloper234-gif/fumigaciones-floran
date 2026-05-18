@@ -19,7 +19,7 @@ const Hero: React.FC = () => {
   };
 
   const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
+    hidden: { opacity: 0, y: 20 },
     visible: {
       opacity: 1,
       y: 0,
@@ -61,18 +61,20 @@ const Hero: React.FC = () => {
           >
             <motion.div 
               variants={badgeVariants}
-              className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/20"
+              className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-3 py-1.5 sm:px-4 sm:py-2 rounded-full border border-white/20 w-fit max-w-full"
             >
-              <span className="w-2.5 h-2.5 rounded-full bg-brand-red animate-pulse shadow-glow"></span>
-              <span className="text-white font-bold text-xs uppercase tracking-widest">Joel Flores — Exterminador Autorizado</span>
+              <span className="w-2.5 h-2.5 rounded-full bg-brand-red animate-pulse shadow-glow shrink-0"></span>
+              <span className="text-white font-bold text-[10px] sm:text-xs uppercase tracking-wider sm:tracking-widest whitespace-normal sm:whitespace-nowrap text-left sm:text-center leading-tight">
+                Joel Flores — Exterminador Autorizado
+              </span>
             </motion.div>
             
             <motion.h1 
               variants={itemVariants}
-              className="font-display text-4xl lg:text-6xl font-black leading-[1.1] tracking-tight text-white"
+              className="font-display text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black leading-[1.1] tracking-tight text-white"
               style={{ letterSpacing: '-0.02em' }}
             >
-              Fumigación y Sanitización <br />
+              Fumigación y Sanitización <br className="hidden sm:inline" />{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-red to-red-500">
                 Profesional en León
               </span>
@@ -90,14 +92,14 @@ const Hero: React.FC = () => {
               variants={itemVariants}
               className="bg-brand-red/10 border-l-4 border-brand-red px-6 py-4 rounded-r-2xl max-w-xl backdrop-blur-sm shadow-soft"
             >
-              <p className="text-xl md:text-2xl font-display font-extrabold text-white leading-snug italic tracking-tight">
+              <p className="text-lg sm:text-xl md:text-2xl font-display font-extrabold text-white leading-snug italic tracking-tight">
                 "Si de plaga se trata, <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-brand-red">FLORÁN</span> tiene la solución"
               </p>
             </motion.div>
 
             <motion.div 
               variants={itemVariants}
-              className="flex flex-wrap gap-4 pt-4"
+              className="flex flex-col sm:flex-row gap-3 pt-4 w-full sm:w-auto"
             >
               <motion.a
                 whileHover={{ scale: 1.04, y: -2 }}
@@ -105,7 +107,7 @@ const Hero: React.FC = () => {
                 href="https://wa.me/524777643883?text=Hola,%20busco%20informaci%C3%B3n%20para%20un%20servicio%20de%20fumigaci%C3%B3n"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-brand-red text-white px-8 py-4 rounded-full font-bold hover:bg-brand-redHover transition-all flex items-center gap-2 shadow-soft"
+                className="bg-brand-red text-white px-8 py-4 rounded-full font-bold hover:bg-brand-redHover transition-all flex items-center justify-center gap-2 shadow-soft w-full sm:w-auto text-center"
               >
                 Solicita tu Cotización Gratis
               </motion.a>
@@ -113,7 +115,7 @@ const Hero: React.FC = () => {
                 whileHover={{ scale: 1.04, y: -2 }}
                 whileTap={{ scale: 0.98 }}
                 onClick={() => setIsModalOpen(true)}
-                className="group px-8 py-4 rounded-full font-bold text-white border border-white/30 hover:bg-white hover:text-brand-dark transition-all flex items-center gap-2"
+                className="group px-8 py-4 rounded-full font-bold text-white border border-white/30 hover:bg-white hover:text-brand-dark transition-all flex items-center justify-center gap-2 w-full sm:w-auto text-center"
               >
                 Otras líneas de atención 
                 <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
@@ -122,7 +124,7 @@ const Hero: React.FC = () => {
 
             <motion.div 
               variants={itemVariants}
-              className="pt-8 flex flex-wrap gap-8 border-t border-white/10"
+              className="pt-8 flex flex-col sm:flex-row flex-wrap gap-6 sm:gap-8 border-t border-white/10"
             >
               <div className="flex items-center gap-3">
                 <ShieldCheck className="text-brand-red h-8 w-8" />

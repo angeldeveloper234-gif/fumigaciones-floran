@@ -37,10 +37,10 @@ const Reviews: React.FC = () => {
     };
 
     return (
-        <div className="pt-32 pb-24 px-4 sm:px-6 lg:px-8 max-w-full mx-auto overflow-hidden">
+        <div className="pt-32 pb-12 md:pb-16 lg:pb-20 px-4 sm:px-6 lg:px-8 max-w-full mx-auto overflow-hidden">
             {/* SECTION 1: FUNNEL */}
-            <div className="text-center mb-24 max-w-2xl mx-auto px-4">
-                <h1 className="text-4xl font-bold text-brand-dark mb-6">Déjanos tu Calificación</h1>
+            <div className="text-center mb-12 md:mb-16 lg:mb-20 max-w-2xl mx-auto px-4">
+                <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-brand-dark mb-6">Déjanos tu Calificación</h1>
                 <p className="text-gray-600 mb-8 text-lg">Tu opinión es vital para nosotros. Por favor, califica tu experiencia.</p>
 
                 <div className="flex justify-center gap-4 mb-12">
@@ -66,7 +66,7 @@ const Reviews: React.FC = () => {
                 {/* LOGIC: 4-5 STARS */}
                 {rating >= 4 && (
                     <div className="animate-fade-in bg-red-50 p-8 rounded-2xl border border-red-100">
-                        <h3 className="text-2xl font-bold text-red-800 mb-4">¡Muchas Gracias! nos alegra oír eso</h3>
+                        <h3 className="text-xl md:text-2xl font-bold text-red-800 mb-4">¡Muchas Gracias! nos alegra oír eso</h3>
                         <p className="text-red-700 mb-6">Nos ayudarías mucho si compartes tu experiencia en Google.</p>
                         <a
                             href={googleMapsLink}
@@ -83,7 +83,7 @@ const Reviews: React.FC = () => {
                 {/* LOGIC: 1-3 STARS */}
                 {rating > 0 && rating <= 3 && !formSubmitted && (
                     <div className="animate-fade-in bg-orange-50 p-8 rounded-2xl border border-orange-100">
-                        <h3 className="text-2xl font-bold text-orange-800 mb-2">Lamentamos esto</h3>
+                        <h3 className="text-xl md:text-2xl font-bold text-orange-800 mb-2">Lamentamos esto</h3>
                         <p className="text-orange-700 mb-6">Cuéntanos qué pasó para solucionarlo inmediatamente.</p>
 
                         <form onSubmit={handleFormSubmit} className="text-left space-y-4">

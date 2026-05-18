@@ -24,7 +24,7 @@ const Services: React.FC = () => {
   };
 
   const cardVariants = {
-    hidden: { opacity: 0, y: 40 },
+    hidden: { opacity: 0, y: 20 },
     visible: { 
       opacity: 1, 
       y: 0,
@@ -33,18 +33,18 @@ const Services: React.FC = () => {
   };
 
   return (
-    <section id="servicios" className="py-24 bg-white relative">
+    <section id="servicios" className="py-12 md:py-16 lg:py-20 bg-white relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
           variants={headerVariants}
-          className="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 gap-6"
+          className="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 md:mb-12 lg:mb-16 gap-6"
         >
           <div className="max-w-2xl">
             <span className="text-brand-red font-bold tracking-widest uppercase text-xs mb-2 block font-sans">Nuestros Servicios</span>
-            <h2 className="font-display text-4xl lg:text-5xl font-black text-brand-dark tracking-tight leading-tight">
+            <h2 className="font-display text-2xl md:text-3xl lg:text-4xl font-black text-brand-dark tracking-tight leading-tight">
               Fumigación y Sanitización <br /> Profesional
             </h2>
           </div>

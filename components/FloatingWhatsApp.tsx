@@ -11,16 +11,15 @@ const FloatingWhatsApp: React.FC = () => {
 
   return (
     <>
-      <div className="fixed bottom-8 right-8 z-50 group">
+      <div className="fixed bottom-4 right-4 sm:bottom-8 sm:right-8 z-50 group">
         <button
           onClick={handleClick}
-          className="relative flex items-center justify-center bg-[#25D366] text-white rounded-full shadow-soft hover:shadow-lg hover:bg-[#20bd5a] transition-all duration-300 transform hover:-translate-y-1 overflow-hidden"
-          style={{ padding: '12px 14px' }}
+          className="relative flex items-center justify-center bg-[#25D366] text-white rounded-full shadow-soft hover:shadow-lg hover:bg-[#20bd5a] transition-all duration-300 transform hover:-translate-y-1 overflow-hidden p-3 sm:p-3.5"
           aria-label="Contactar por WhatsApp"
         >
-          <MessageCircle size={28} className="relative z-10" />
+          <MessageCircle size={24} className="relative z-10 sm:w-7 sm:h-7" />
           
-          <span className="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 ease-in-out whitespace-nowrap font-semibold text-sm pl-0 group-hover:pl-2">
+          <span className="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 ease-in-out whitespace-nowrap font-semibold text-xs sm:text-sm pl-0 group-hover:pl-2">
             WhatsApp Inmediato
           </span>
         </button>

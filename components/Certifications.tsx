@@ -4,13 +4,13 @@ import { motion } from 'framer-motion';
 
 const Certifications: React.FC = () => {
   return (
-    <section id="certificaciones" className="py-24 bg-white border-b border-gray-100 overflow-hidden">
+    <section id="certificaciones" className="py-12 md:py-16 lg:py-20 bg-white border-b border-gray-100 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col lg:flex-row gap-16 items-center">
+        <div className="flex flex-col lg:flex-row gap-8 md:gap-12 lg:gap-16 items-center">
           
           <motion.div 
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
             className="w-full lg:w-1/2"
@@ -18,7 +18,7 @@ const Certifications: React.FC = () => {
              <div className="inline-block bg-red-50 text-brand-red px-4 py-1.5 rounded-full text-xs font-bold mb-6 tracking-wide font-sans">
                 100% Certificados
              </div>
-            <h2 className="font-display text-4xl font-extrabold text-brand-dark mb-6 tracking-tight leading-tight">
+            <h2 className="font-display text-2xl md:text-3xl lg:text-4xl font-extrabold text-brand-dark mb-6 tracking-tight leading-tight">
               Cumplimiento Normativo y Seguridad Sanitaria
             </h2>
             <p className="text-gray-600 text-lg mb-10 leading-relaxed font-light">
@@ -81,8 +81,8 @@ const Certifications: React.FC = () => {
           </motion.div>
           
           <motion.div 
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
             className="w-full lg:w-1/2 relative"
